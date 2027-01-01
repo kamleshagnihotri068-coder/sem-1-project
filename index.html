@@ -1,0 +1,222 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>HillStay — Hotel Room Booking</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+</head>
+<body>
+
+    <header class="navbar">
+        <a href="#room-all" class="logo-text">
+            <i class="fa-solid fa-hotel"></i> HILL<span>STAY</span>
+        </a>
+
+        <nav class="nav-links">
+            <a href="#rooms">Rooms</a>
+            <a href="#amenities">Amenities</a>
+            <a href="#policies">Policies</a>
+        </nav>
+
+        <a href="#booking-modal" class="nav-cta">Book Now</a>
+    </header>
+
+    <section class="hero">
+        <div class="hero-overlay">
+            <div class="hero-content">
+                <span class="badge">DIRECT ROOM RESERVATIONS</span>
+                <h1>Book Mountain &amp; Valley Rooms</h1>
+                <p>Compare verified rooms, check-in dates, and nightly rates across Manali, Mussoorie, and Kashmir.</p>
+
+                <form class="search-bar" action="#rooms" method="get">
+                    <label class="field">
+                        <span>Destination</span>
+                        <select name="city">
+                            <option value="all">All Locations</option>
+                            <option value="manali">Manali</option>
+                            <option value="mussoorie">Mussoorie</option>
+                            <option value="kashmir">Srinagar / Pahalgam</option>
+                        </select>
+                    </label>
+                    <label class="field">
+                        <span>Check-in</span>
+                        <input type="date" name="checkin" value="2027-02-10">
+                    </label>
+                    <label class="field">
+                        <span>Check-out</span>
+                        <input type="date" name="checkout" value="2027-02-13">
+                    </label>
+                    <label class="field">
+                        <span>Guests</span>
+                        <select name="guests">
+                            <option>2 Adults</option>
+                            <option>2 Adults, 1 Child</option>
+                            <option>4 Adults (Family)</option>
+                        </select>
+                    </label>
+                    <a href="#rooms" class="btn-primary">Search Rooms</a>
+                </form>
+            </div>
+        </div>
+    </section>
+
+    <div class="catalog-wrapper" id="rooms">
+        <span id="room-all" class="filter-anchor"></span>
+        <span id="room-deluxe" class="filter-anchor"></span>
+        <span id="room-cabin" class="filter-anchor"></span>
+        <span id="room-suite" class="filter-anchor"></span>
+        <span id="room-budget" class="filter-anchor"></span>
+
+        <div class="filter-bar">
+            <a href="#room-all" class="pill default-active">All Rooms</a>
+            <a href="#room-deluxe" class="pill">Deluxe Rooms</a>
+            <a href="#room-cabin" class="pill">Timber Cabins</a>
+            <a href="#room-suite" class="pill">Family Suites</a>
+            <a href="#room-budget" class="pill">Budget Stays</a>
+        </div>
+
+        <main class="room-grid">
+            <article class="room-card" data-type="cabin">
+                <img src="https://images.unsplash.com/photo-1510798831971-661eb04b3739?auto=format&fit=crop&w=700&q=80" alt="Cedar Ridge A-Frame Room">
+                <div class="card-body">
+                    <span class="tag">Old Manali • 2 Guests</span>
+                    <h3>Cedar Ridge A-Frame</h3>
+                    <p class="specs">King bed • Wood fireplace • Balcony view</p>
+                    <div class="card-footer">
+                        <div class="price"><strong>₹4,850</strong> <span>/ night</span></div>
+                        <a href="#booking-modal" class="btn-book">Select Room</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="room-card" data-type="deluxe">
+                <img src="https://images.unsplash.com/photo-1566073771259-6a8506099945?auto=format&fit=crop&w=700&q=80" alt="Deodar Crest Deluxe Room">
+                <div class="card-body">
+                    <span class="tag">Mussoorie • 2 Guests</span>
+                    <h3>Deodar Crest Deluxe</h3>
+                    <p class="specs">Queen bed • Valley deck • Breakfast included</p>
+                    <div class="card-footer">
+                        <div class="price"><strong>₹5,400</strong> <span>/ night</span></div>
+                        <a href="#booking-modal" class="btn-book">Select Room</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="room-card" data-type="suite">
+                <img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=700&q=80" alt="Lidder Pine Family Suite">
+                <div class="card-body">
+                    <span class="tag">Pahalgam • 4 Guests</span>
+                    <h3>Lidder Pine Family Suite</h3>
+                    <p class="specs">2 bedrooms • Central heating • Snow view</p>
+                    <div class="card-footer">
+                        <div class="price"><strong>₹6,900</strong> <span>/ night</span></div>
+                        <a href="#booking-modal" class="btn-book">Select Room</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="room-card" data-type="budget">
+                <img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=700&q=80" alt="Kullu Orchard Standard Room">
+                <div class="card-body">
+                    <span class="tag">Naggar, Manali • 2 Guests</span>
+                    <h3>Kullu Orchard Room</h3>
+                    <p class="specs">Double bed • Wi-Fi • Garden access</p>
+                    <div class="card-footer">
+                        <div class="price"><strong>₹2,150</strong> <span>/ night</span></div>
+                        <a href="#booking-modal" class="btn-book">Select Room</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="room-card" data-type="cabin">
+                <img src="https://images.unsplash.com/photo-1445019980597-93fa8acb246c?auto=format&fit=crop&w=700&q=80" alt="Sonamarg Glass Chalet">
+                <div class="card-body">
+                    <span class="tag">Sonamarg • 2–3 Guests</span>
+                    <h3>Sonamarg Glass Chalet</h3>
+                    <p class="specs">Panoramic glass • Heater • Lounge area</p>
+                    <div class="card-footer">
+                        <div class="price"><strong>₹7,600</strong> <span>/ night</span></div>
+                        <a href="#booking-modal" class="btn-book">Select Room</a>
+                    </div>
+                </div>
+            </article>
+
+            <article class="room-card" data-type="deluxe">
+                <img src="https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=700&q=80" alt="Mistline Cottage Room">
+                <div class="card-body">
+                    <span class="tag">Landour • 2 Guests</span>
+                    <h3>Mistline Heritage Room</h3>
+                    <p class="specs">Sit-out balcony • Tea station • Free parking</p>
+                    <div class="card-footer">
+                        <div class="price"><strong>₹3,960</strong> <span>/ night</span></div>
+                        <a href="#booking-modal" class="btn-book">Select Room</a>
+                    </div>
+                </div>
+            </article>
+        </main>
+    </div>
+
+    <section class="info-strip" id="amenities">
+        <div class="info-box">
+            <i class="fa-solid fa-temperature-high"></i>
+            <strong>Winter Heating</strong>
+            <span>Verified heaters &amp; insulated rooms</span>
+        </div>
+        <div class="info-box">
+            <i class="fa-solid fa-square-parking"></i>
+            <strong>Ghat Parking</strong>
+            <span>Clear access &amp; cab pickup notes</span>
+        </div>
+        <div class="info-box">
+            <i class="fa-solid fa-utensils"></i>
+            <strong>Local Dining</strong>
+            <span>Hot breakfast &amp; dinner options</span>
+        </div>
+    </section>
+
+    <!-- Pure CSS Booking Drawer / Modal -->
+    <div class="modal" id="booking-modal">
+        <div class="modal-card">
+            <div class="modal-header">
+                <h3>Complete Room Reservation</h3>
+                <a href="#rooms" class="close-btn" aria-label="Close">&times;</a>
+            </div>
+            <form class="modal-form" action="#confirmed" method="get">
+                <label>
+                    Guest Full Name
+                    <input type="text" required placeholder="e.g., Tripti">
+                </label>
+                <label>
+                    Email Address
+                    <input type="email" required placeholder="name@example.com">
+                </label>
+                <div class="two-col">
+                    <label>
+                        Check-in
+                        <input type="date" value="2027-02-10" required>
+                    </label>
+                    <label>
+                        Nights
+                        <input type="number" min="1" max="30" value="2" required>
+                    </label>
+                </div>
+                <label>
+                    Special Requests
+                    <textarea rows="3" placeholder="Extra blanket, late check-in, ground floor..."></textarea>
+                </label>
+                <div class="modal-actions">
+                    <a href="#rooms" class="btn-cancel">Cancel</a>
+                    <button type="submit" class="btn-primary">Confirm Request</button>
+                </div>
+            </form>
+        </div>
+    </div>
+
+    <footer id="policies">
+        <p>Free date modification up to 48 hours before check-in • &copy; 2027 HillStay</p>
+    </footer>
+
+</body>
+</html>
